@@ -1,0 +1,4 @@
+interface:
+  display_name: "External Skill Adapter"
+  short_description: "Adapt external skills into Codex-ready workflows"
+  default_prompt: "Use $external-skill-adapter to adapt this external skill into a Codex-ready local skill with tests and a share package."
